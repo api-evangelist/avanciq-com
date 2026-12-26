@@ -1,4 +1,4 @@
-# Avanciq - tax rates, codes, e-invoices, calculation and accessibility checks
+# Avanciq
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Avanciq - tax rates, codes, e-invoices, calculation and accessibility checks is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://avanciq.com/
+Avanciq provides a trust layer for AI agents, delivering verified business facts such as VAT/GST rates, e‑invoice codes, foreign‑exchange data, and business days. It offers free API keys, REST and MCP interfaces, and tools for checking accessibility and compliance of websites. The service includes a toolpulse for MCP server validation and a range of APIs to support automated decision‑making.
+
+**Areas:** AI Checks · Toolpulse · Business Facts API · Website Accessibility · Pricing · API
+
+## Avanciq on APIs.io
+
+Everything profiled for Avanciq is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/avanciq-com/](https://apis.io/providers/avanciq-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Avanciq Accessibility API](https://apis.io/apis/avanciq-com/avanciq-com-accessibility-api/) — The Accessibility API from Avanciq, for accessibility.
+- [Avanciq Facts API](https://apis.io/apis/avanciq-com/avanciq-com-facts-api/) — The Facts API from Avanciq, for facts.
+- [Avanciq Feedback API](https://apis.io/apis/avanciq-com/avanciq-com-feedback-api/) — The Feedback API from Avanciq, for feedback.
+- [Avanciq Keys API](https://apis.io/apis/avanciq-com/avanciq-com-keys-api/) — The Keys API from Avanciq, for keys.
+- [Avanciq Tool checks API](https://apis.io/apis/avanciq-com/avanciq-com-tool-checks-api/) — Toolpulse: checks of other MCP servers.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Avanciq Agentic Access](https://apis.io/agentic-access/avanciq-com/avanciq-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Avanciq Com Context](https://apis.io/jsonld/avanciq-com/avanciq-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Avanciq API Rules](https://apis.io/rules/avanciq-com/avanciq-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Avanciq Authentication](https://apis.io/security/avanciq-com/avanciq-com-authentication/)
+- [Avanciq Domain Security](https://apis.io/security/avanciq-com/avanciq-com-domain-security/)
+- [Avanciq Vulnerability Disclosure](https://apis.io/security/avanciq-com/avanciq-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Avanciq Plans Pricing](https://apis.io/plans/avanciq-com/avanciq-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://avanciq.com/)
+- [Documentation](https://avanciq.com/developers/)
+- [Getting started](https://avanciq.com/developers/#quick-start)
+- [API reference](https://avanciq.com/developers/)
+- [Pricing](https://avanciq.com/pricing/)
+- [Support](https://avanciq.com/answers/wordpress-plugin-find-and-fix-accessibility-issues/)
+- [Blog](https://avanciq.com/blog/)
+- [Security](https://avanciq.com/security/)
+- [Trust centre](https://avanciq.com/trust/)
+- [Terms of service](https://avanciq.com/terms/)
+- [Privacy policy](https://avanciq.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 58.2** — strong · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 59.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 54.9 |
+
+**Agent readiness 42.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | documented (partial credit) |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 36.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/avanciq-com/](https://apis.io/providers/avanciq-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Avanciq: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/avanciq-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
